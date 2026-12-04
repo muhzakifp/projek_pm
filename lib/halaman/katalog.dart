@@ -163,7 +163,7 @@ class KatalogState extends State<Katalog>{
       ),
       body : SingleChildScrollView(
         child: Container(
-          padding: const EdgeInsets.symmetric(vertical : 16.0),
+          padding: const EdgeInsets.all(8.0),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
@@ -174,6 +174,7 @@ class KatalogState extends State<Katalog>{
               const Text('Daftar Menu Makanan & Minuman', style : TextStyle(fontSize: 18.0,fontWeight: FontWeight.bold),
               ),
               Container(height: 10.0),
+              const Divider(),
               
               Row(
                 children: <Widget>[
